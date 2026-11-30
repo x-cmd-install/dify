@@ -14,14 +14,14 @@ x install dify
 
 ## Code insight
 
-Total: **2,763,906** lines of code across **15155** files in the top 5 languages.
+Total: **2,852,783** lines of code across **15532** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,196,155 | 26,386 | 195,565 | 5245 |
-| Tsx | 721,444 | 4,919 | 57,490 | 4799 |
-| TypeScript | 453,401 | 28,538 | 57,714 | 3072 |
-| Json | 289,248 | 0 | 2 | 1891 |
+| Python | 1,237,419 | 26,526 | 200,293 | 5412 |
+| Tsx | 753,664 | 5,004 | 59,454 | 4952 |
+| TypeScript | 464,637 | 29,395 | 59,051 | 3129 |
+| Json | 293,389 | 0 | 2 | 1891 |
 | JavaScript | 33,416 | 23,415 | 4,386 | 148 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **2,763,906** lines of code across **15155** files in the top 5 languages
 ## Release
 
 - **Latest**: `1.20.0` (2026-11-18)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 162,083 · **Forks**: 25,579 · **Open issues**: 20,096 · **Contributors**: 1,603
+- **Stars**: 162,143 · **Forks**: 25,598 · **Open issues**: 20,100 · **Contributors**: 1,603
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 16705 · **Open PRs**: 712 · **Closed issues**: 19473 · **Open issues**: 623 · **Commits**: 15667
+- **Releases**: 173 · **Merged PRs**: 16738 · **Open PRs**: 714 · **Closed issues**: 19473 · **Open issues**: 627 · **Commits**: 15697
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 998 | 362 | 241 | 261 | 979 |
-| last60d | 2026-09-30 | 3 | 2002 | 507 | 552 | 349 | 2192 |
-| 90d | 2026-08-31 | 4 | 2838 | 618 | 882 | 453 | 3007 |
-| last180d | 2026-06-02 | 9 | 5177 | 681 | 1652 | 602 | 5964 |
-| 360d | 2025-12-04 | 25 | 8186 | 712 | 4471 | 620 | 10266 |
-| last720d | 2024-12-09 | 63 | 12357 | 712 | 14243 | 623 | 11400 |
+| 30d | 2026-10-31 | 2 | 1014 | 363 | 237 | 259 | 1018 |
+| last60d | 2026-10-01 | 3 | 2023 | 508 | 550 | 349 | 2231 |
+| 90d | 2026-09-01 | 4 | 2845 | 618 | 869 | 454 | 3046 |
+| last180d | 2026-06-03 | 9 | 5187 | 683 | 1637 | 606 | 6003 |
+| 360d | 2025-12-05 | 25 | 8203 | 714 | 4439 | 624 | 10305 |
+| last720d | 2024-12-10 | 62 | 12384 | 714 | 14228 | 627 | 11414 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for dify lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:34:20Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:22:11Z._
