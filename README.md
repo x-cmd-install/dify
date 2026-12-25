@@ -14,15 +14,15 @@ x install dify
 
 ## Code insight
 
-Total: **3,217,686** lines of code across **17563** files in the top 5 languages.
+Total: **3,175,315** lines of code across **17305** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,414,351 | 23,821 | 223,290 | 6497 |
-| Tsx | 855,057 | 8,135 | 67,135 | 5544 |
-| TypeScript | 523,184 | 32,884 | 64,394 | 3464 |
-| Json | 321,975 | 0 | 2 | 1962 |
-| Yaml | 33,313 | 439 | 1,340 | 96 |
+| Python | 1,400,254 | 22,113 | 219,242 | 6381 |
+| Tsx | 838,696 | 8,188 | 66,009 | 5448 |
+| TypeScript | 520,531 | 32,976 | 64,153 | 3431 |
+| Json | 313,302 | 0 | 2 | 1957 |
+| Yaml | 32,808 | 433 | 1,340 | 88 |
 
 ## Source
 
@@ -32,39 +32,39 @@ Total: **3,217,686** lines of code across **17563** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `1.21.0` (2026-12-11)
-- **Last commit**: 2026-12-24
+- **Latest**: `1.21.1` (2026-12-25)
+- **Last commit**: 2026-12-25
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 163,620 · **Forks**: 25,956 · **Open issues**: 20,340 · **Contributors**: 1,655
+- **Stars**: 163,693 · **Forks**: 25,973 · **Open issues**: 20,367 · **Contributors**: 1,659
 
 ## Totals (cumulative)
 
-- **Releases**: 174 · **Merged PRs**: 17866 · **Open PRs**: 964 · **Closed issues**: 19582 · **Open issues**: 758 · **Commits**: 16690
+- **Releases**: 175 · **Merged PRs**: 17927 · **Open PRs**: 960 · **Closed issues**: 19609 · **Open issues**: 758 · **Commits**: 16750
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 1240 | 444 | 100 | 226 | 1225 |
-| last60d | 2026-10-25 | 3 | 2407 | 654 | 421 | 422 | 2605 |
-| 90d | 2026-09-25 | 4 | 3346 | 803 | 709 | 505 | 3561 |
-| last180d | 2026-06-27 | 9 | 5835 | 924 | 1542 | 728 | 6502 |
-| 360d | 2025-12-29 | 22 | 8948 | 963 | 4036 | 754 | 10941 |
-| last720d | 2025-01-03 | 60 | 13219 | 964 | 13962 | 758 | 12118 |
+| 30d | 2026-11-25 | 2 | 1226 | 432 | 121 | 224 | 1295 |
+| last60d | 2026-10-26 | 4 | 2417 | 646 | 428 | 423 | 2675 |
+| 90d | 2026-09-26 | 5 | 3394 | 797 | 730 | 503 | 3631 |
+| last180d | 2026-06-28 | 10 | 5889 | 920 | 1562 | 728 | 6572 |
+| 360d | 2025-12-30 | 23 | 8995 | 959 | 4040 | 754 | 11011 |
+| last720d | 2025-01-04 | 61 | 13280 | 960 | 13984 | 758 | 12165 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [difyctl-v1.21.0-checksums.txt](https://github.com/langgenius/dify/releases/download/1.21.0/difyctl-v1.21.0-checksums.txt) | 472 B | `other` |
-| [difyctl-v1.21.0-darwin-arm64](https://github.com/langgenius/dify/releases/download/1.21.0/difyctl-v1.21.0-darwin-arm64) | 60.3 MiB | `native/darwin/arm64` |
-| [difyctl-v1.21.0-darwin-x64](https://github.com/langgenius/dify/releases/download/1.21.0/difyctl-v1.21.0-darwin-x64) | 67.1 MiB | `native/darwin/x64` |
-| [difyctl-v1.21.0-linux-arm64](https://github.com/langgenius/dify/releases/download/1.21.0/difyctl-v1.21.0-linux-arm64) | 80.6 MiB | `native/linux/arm64` |
-| [difyctl-v1.21.0-linux-x64](https://github.com/langgenius/dify/releases/download/1.21.0/difyctl-v1.21.0-linux-x64) | 81.0 MiB | `other` |
-| [difyctl-v1.21.0-windows-x64.exe](https://github.com/langgenius/dify/releases/download/1.21.0/difyctl-v1.21.0-windows-x64.exe) | 84.3 MiB | `native/win/x64` |
+| [difyctl-v1.21.1-checksums.txt](https://github.com/langgenius/dify/releases/download/1.21.1/difyctl-v1.21.1-checksums.txt) | 472 B | `other` |
+| [difyctl-v1.21.1-darwin-arm64](https://github.com/langgenius/dify/releases/download/1.21.1/difyctl-v1.21.1-darwin-arm64) | 60.3 MiB | `native/darwin/arm64` |
+| [difyctl-v1.21.1-darwin-x64](https://github.com/langgenius/dify/releases/download/1.21.1/difyctl-v1.21.1-darwin-x64) | 67.1 MiB | `native/darwin/x64` |
+| [difyctl-v1.21.1-linux-arm64](https://github.com/langgenius/dify/releases/download/1.21.1/difyctl-v1.21.1-linux-arm64) | 80.6 MiB | `native/linux/arm64` |
+| [difyctl-v1.21.1-linux-x64](https://github.com/langgenius/dify/releases/download/1.21.1/difyctl-v1.21.1-linux-x64) | 81.0 MiB | `other` |
+| [difyctl-v1.21.1-windows-x64.exe](https://github.com/langgenius/dify/releases/download/1.21.1/difyctl-v1.21.1-windows-x64.exe) | 84.4 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -75,4 +75,4 @@ Install metadata for dify lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:19:30Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:13:05Z._
