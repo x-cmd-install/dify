@@ -1,0 +1,233 @@
+about:
+  description: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+  license: NOASSERTION
+  homepage: https://dify.ai
+  head: 500dccc
+  archived: false
+  latestVersion: "1.21.1"
+  latestRelease: "1.21.1"
+  latestPrerelease: "1.16.0-rc1"
+  collectedAt: 2026-12-25T07:10:59Z
+timeline:
+  created: 2023-04-12
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-25
+  lastRelease: 2026-12-25
+  lastPrerelease: 2026-07-09
+popularity:
+  star: 163693
+  watcher: 888
+  fork: 25973
+  release: 175
+  contributor: 1659
+  pullRequest: 23698
+  issue: 20367
+language:
+  Python: 64034689
+  TypeScript: 46698357
+  JavaScript: 1420531
+  Go: 591279
+  MDX: 304645
+  CSS: 286265
+  Shell: 128473
+  Gherkin: 81827
+  HTML: 21625
+  Makefile: 17659
+  PHP: 17059
+  Dockerfile: 15892
+  PowerShell: 15578
+  Mako: 518
+totalBytes: 113634397
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 2
+    mergedPR: 1226
+    openPR: 432
+    closedIssue: 121
+    openIssue: 224
+    commit: 1295
+  last60d:
+    since: 2026-10-26
+    release: 4
+    mergedPR: 2417
+    openPR: 646
+    closedIssue: 428
+    openIssue: 423
+    commit: 2675
+  last90d:
+    since: 2026-09-26
+    release: 5
+    mergedPR: 3394
+    openPR: 797
+    closedIssue: 730
+    openIssue: 503
+    commit: 3631
+  last180d:
+    since: 2026-06-28
+    release: 10
+    mergedPR: 5889
+    openPR: 920
+    closedIssue: 1562
+    openIssue: 728
+    commit: 6572
+  last360d:
+    since: 2025-12-30
+    release: 23
+    mergedPR: 8995
+    openPR: 959
+    closedIssue: 4040
+    openIssue: 754
+    commit: 11011
+  last720d:
+    since: 2025-01-04
+    release: 61
+    mergedPR: 13280
+    openPR: 960
+    closedIssue: 13984
+    openIssue: 758
+    commit: 12165
+total:
+  release: 175
+  mergedPR: 17927
+  openPR: 960
+  closedIssue: 19609
+  openIssue: 758
+  commit: 16750
+---
+path: /home/runner/.x-repo/github.com/langgenius/dify
+collectedAt: 2026-12-25T07:12:37Z
+loc:
+  Python:
+    code: 1400254
+    comments: 22113
+    blanks: 219242
+    files: 6381
+  Tsx:
+    code: 838696
+    comments: 8188
+    blanks: 66009
+    files: 5448
+  TypeScript:
+    code: 520531
+    comments: 32976
+    blanks: 64153
+    files: 3431
+  Json:
+    code: 313302
+    comments: 0
+    blanks: 2
+    files: 1957
+  Yaml:
+    code: 32808
+    comments: 433
+    blanks: 1340
+    files: 88
+  JavaScript:
+    code: 28073
+    comments: 23335
+    blanks: 4278
+    files: 119
+  Go:
+    code: 17317
+    comments: 996
+    blanks: 1851
+    files: 90
+  Svg:
+    code: 10316
+    comments: 0
+    blanks: 7
+    files: 677
+  Css:
+    code: 7187
+    comments: 256
+    blanks: 1034
+    files: 71
+  Sh:
+    code: 2222
+    comments: 406
+    blanks: 440
+    files: 29
+  Gherkin:
+    code: 1461
+    comments: 7
+    blanks: 121
+    files: 53
+  Toml:
+    code: 1065
+    comments: 62
+    blanks: 147
+    files: 47
+  Php:
+    code: 390
+    comments: 4
+    blanks: 60
+    files: 5
+  Dockerfile:
+    code: 373
+    comments: 79
+    blanks: 96
+    files: 8
+  Makefile:
+    code: 344
+    comments: 32
+    blanks: 62
+    files: 3
+  Bash:
+    code: 322
+    comments: 35
+    blanks: 72
+    files: 11
+  Html:
+    code: 294
+    comments: 3
+    blanks: 0
+    files: 22
+  PowerShell:
+    code: 258
+    comments: 42
+    blanks: 35
+    files: 2
+  Ini:
+    code: 71
+    comments: 9
+    blanks: 12
+    files: 2
+  Xml:
+    code: 17
+    comments: 0
+    blanks: 0
+    files: 1
+  Bitbake:
+    code: 10
+    comments: 15
+    blanks: 12
+    files: 1
+  Autoconf:
+    code: 3
+    comments: 1
+    blanks: 0
+    files: 1
+  Sql:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 72333
+    blanks: 26363
+    files: 375
+  Text:
+    code: 0
+    comments: 1109
+    blanks: 77
+    files: 13
+total:
+  code: 3176620
+  comments: 162498
+  blanks: 385517
+  files: 18836
+---
+
+---
