@@ -38,22 +38,22 @@ Total: **3,148,487** lines of code across **16954** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 164,062 · **Forks**: 26,083 · **Open issues**: 20,448 · **Contributors**: 1,674
+- **Stars**: 164,102 · **Forks**: 26,100 · **Open issues**: 20,457 · **Contributors**: 1,674
 
 ## Totals (cumulative)
 
-- **Releases**: 175 · **Merged PRs**: 18104 · **Open PRs**: 1045 · **Closed issues**: 19640 · **Open issues**: 808 · **Commits**: 16920
+- **Releases**: 175 · **Merged PRs**: 18104 · **Open PRs**: 1065 · **Closed issues**: 19641 · **Open issues**: 816 · **Commits**: 16920
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 1155 | 527 | 82 | 246 | 1171 |
-| last60d | 2026-11-02 | 4 | 2310 | 739 | 365 | 453 | 2551 |
-| 90d | 2026-10-03 | 5 | 3306 | 835 | 695 | 533 | 3685 |
-| last180d | 2026-07-05 | 10 | 5919 | 1005 | 1518 | 763 | 6583 |
-| 360d | 2026-01-06 | 23 | 9089 | 1044 | 3962 | 804 | 11095 |
-| last720d | 2025-01-11 | 59 | 13380 | 1045 | 13864 | 808 | 12285 |
+| 30d | 2026-12-03 | 2 | 1082 | 544 | 78 | 251 | 1171 |
+| last60d | 2026-11-03 | 4 | 2259 | 753 | 349 | 452 | 2551 |
+| 90d | 2026-10-04 | 5 | 3302 | 850 | 693 | 538 | 3685 |
+| last180d | 2026-07-06 | 10 | 5893 | 1025 | 1508 | 769 | 6583 |
+| 360d | 2026-01-07 | 23 | 9073 | 1064 | 3938 | 812 | 11095 |
+| last720d | 2025-01-12 | 59 | 13379 | 1065 | 13862 | 816 | 12285 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for dify lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:09:33Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:28:11Z._
